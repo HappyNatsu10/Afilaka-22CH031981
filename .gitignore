@@ -39,7 +39,7 @@ Thumbs.db
 desktop.ini
 
 # Large Model Files
-*.h5
+
 *.hdf5
 *.pkl
 *.pth
